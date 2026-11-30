@@ -34,7 +34,7 @@ welcome through the channels below.
 
 - Discord: https://discord.gg/GFBsQQ7pCC
 - X: [https://x.com/lore_div_](https://x.com/lore_div_)
-- 
+  
 ## License
 
 See [LICENSE](LICENSE). The license for the published code will be stated when the code is
