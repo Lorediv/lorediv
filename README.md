@@ -37,5 +37,4 @@ welcome through the channels below.
   
 ## License
 
-See [LICENSE](LICENSE). The license for the published code will be stated when the code is
-published.
+See [LICENSE](LICENSE).
